@@ -1,16 +1,29 @@
 import type { Metadata } from "next";
+import { Playfair_Display, Montserrat } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 
+const playfair = Playfair_Display({
+  subsets: ["latin"],
+  weight: ["400", "700"],
+  variable: "--font-playfair",
+});
+
+const montserrat = Montserrat({
+  subsets: ["latin"],
+  weight: ["300", "400", "600"],
+  variable: "--font-montserrat",
+});
+
 export const metadata: Metadata = {
-  title: "ATHENA - Academia de Extensiones de Pestañas Online | Cursos Profesionales",
-  description: "Aprende extensiones de pestañas profesionales a tu ritmo con ATHENA. Cursos online de técnica clásica, volumen ruso, lash lifting y más. Conviértete en lash artist certificada.",
-  keywords: ["cursos de pestañas", "extensiones de pestañas", "lash artist", "volumen ruso", "lash lifting", "academia de pestañas online"],
-  authors: [{ name: "ATHENA Academia" }],
+  title: "Master Lashes - Cursos de Extensiones de Pestañas Online",
+  description: "Aprende extensiones de pestañas con Tania Bravo. Cursos online y presenciales desde técnicas clásicas hasta volumen ruso. Conviértete en Lash Artist profesional.",
+  keywords: ["cursos de pestañas", "extensiones de pestañas", "lash artist", "volumen ruso", "lash lifting", "Master Lashes", "Tania Bravo"],
+  authors: [{ name: "Tania Bravo - Master Lashes" }],
   openGraph: {
-    title: "ATHENA - Academia de Extensiones de Pestañas Online",
-    description: "Cursos profesionales de extensiones de pestañas online. Aprende a tu ritmo con acceso de por vida.",
+    title: "Master Lashes - Cursos de Extensiones de Pestañas Online",
+    description: "Aprende extensiones de pestañas con Tania Bravo. Cursos online y presenciales desde técnicas clásicas hasta volumen ruso.",
     type: "website",
   },
 };
@@ -21,8 +34,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es">
-      <body className="antialiased">
+    <html lang="es" className={`${playfair.variable} ${montserrat.variable}`}>
+      <body className={`${montserrat.className} antialiased`}>
         <Header />
         <main>{children}</main>
         <Footer />

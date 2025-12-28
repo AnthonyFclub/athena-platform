@@ -31,8 +31,8 @@ export default function Header() {
     return (
         <header
             className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled
-                    ? 'bg-white/95 backdrop-blur-md shadow-md py-4'
-                    : 'bg-transparent py-6'
+                ? 'bg-white/95 backdrop-blur-md shadow-md py-4'
+                : 'bg-transparent py-6'
                 }`}
         >
             <div className="container mx-auto px-6">
@@ -41,9 +41,9 @@ export default function Header() {
                     <Link href="/" className="flex items-center gap-2 group">
                         <div className="relative">
                             <h1 className="text-2xl md:text-3xl font-bold bg-gradient-to-r from-[#F4C2C2] to-[#D4AF37] bg-clip-text text-transparent transition-all duration-300 group-hover:scale-105">
-                                ATHENA
+                                Master Lashes
                             </h1>
-                            <p className="text-xs text-gray-600 font-normal -mt-1">Academia de Maquillaje</p>
+                            <p className="text-xs text-gray-600 font-normal -mt-1">by Tania Bravo</p>
                         </div>
                     </Link>
 
@@ -54,8 +54,8 @@ export default function Header() {
                                 key={link.href}
                                 href={link.href}
                                 className={`text-base font-medium transition-colors duration-200 ${pathname === link.href
-                                        ? 'text-[#D4AF37]'
-                                        : 'text-[#2D2D2D] hover:text-[#D4AF37]'
+                                    ? 'text-[#D4AF37]'
+                                    : 'text-[#2D2D2D] hover:text-[#D4AF37]'
                                     }`}
                             >
                                 {link.label}
@@ -98,8 +98,8 @@ export default function Header() {
                                     href={link.href}
                                     onClick={() => setIsMobileMenuOpen(false)}
                                     className={`text-lg font-medium transition-colors duration-200 py-2 ${pathname === link.href
-                                            ? 'text-[#D4AF37]'
-                                            : 'text-[#2D2D2D] hover:text-[#D4AF37]'
+                                        ? 'text-[#D4AF37]'
+                                        : 'text-[#2D2D2D] hover:text-[#D4AF37]'
                                         }`}
                                 >
                                     {link.label}
